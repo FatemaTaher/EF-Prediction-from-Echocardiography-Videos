@@ -75,6 +75,20 @@ https://stanfordaimi.azurewebsites.net/datasets/834e1cd1-92f7-4268-9daa-d359198b
 
 ---
 
+## 📈 Results
+
+Final model, held-out test split of EchoNet-Dynamic (from `Training.ipynb`):
+
+| Metric | Value |
+|---|---|
+| MAE | 5.16 EF percentage points |
+| RMSE | 7.02 EF percentage points |
+| R² | 0.672 |
+
+The notebook trains for 50 epochs and keeps the checkpoint with the best validation loss. These are results of a single run on one split.
+
+---
+
 ## 🌐 Web Application Features
 - Upload echocardiography videos (MP4, AVI, MOV, MKV)
 - Color-coded EF severity visualization
